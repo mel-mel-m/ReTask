@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Activity Website Tracker",
+  "version": "1.3.0",
+  "description": "Tracks the active website domain and sends time segments to the local Python tracker.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "nativeMessaging",
+    "alarms"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "action": {
+    "default_title": "ReTask 웹 활동 수집",
+    "default_popup": "popup.html"
+  }
+}

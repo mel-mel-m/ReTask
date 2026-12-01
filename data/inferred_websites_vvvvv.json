@@ -1,0 +1,499 @@
+{
+  "participant_id": "vvvvv",
+  "basis": "Website destinations and intervals are inferred from observed neighboring applications and Chrome session bounds. Actual visited addresses were not recorded. Task labels were not used to choose domains. Existing program labels are inherited.",
+  "added_rows": 184,
+  "sessions": [
+    {
+      "chrome_timestamp": "2026-11-30 19:21:13.835000",
+      "chrome_duration_sec": 19.478,
+      "website_duration_sec": 12.202,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 19:21:56.558000",
+      "chrome_duration_sec": 19.251,
+      "website_duration_sec": 9.415,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-11-30 19:22:46.431000",
+      "chrome_duration_sec": 2.449,
+      "website_duration_sec": 1.399,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 19:23:05.731000",
+      "chrome_duration_sec": 43.691,
+      "website_duration_sec": 29.555,
+      "website_rows": 3
+    },
+    {
+      "chrome_timestamp": "2026-11-30 19:29:00.023000",
+      "chrome_duration_sec": 14.721,
+      "website_duration_sec": 10.644,
+      "website_rows": 3
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:09:01.878000",
+      "chrome_duration_sec": 16.307,
+      "website_duration_sec": 12.642,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:09:20.333000",
+      "chrome_duration_sec": 7.715,
+      "website_duration_sec": 4.229,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:10:19.727000",
+      "chrome_duration_sec": 10.429,
+      "website_duration_sec": 4.092,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:11:05.726000",
+      "chrome_duration_sec": 6.911,
+      "website_duration_sec": 4.643,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:11:25.519000",
+      "chrome_duration_sec": 47.894,
+      "website_duration_sec": 19.385,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:12:17.043000",
+      "chrome_duration_sec": 29.949,
+      "website_duration_sec": 12.563,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:13:20.645000",
+      "chrome_duration_sec": 6.129,
+      "website_duration_sec": 2.915,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:13:30.694000",
+      "chrome_duration_sec": 22.378,
+      "website_duration_sec": 14.646,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:13:53.126000",
+      "chrome_duration_sec": 7.615,
+      "website_duration_sec": 4.41,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:37:40.837000",
+      "chrome_duration_sec": 16.016,
+      "website_duration_sec": 10.877,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:47:41.263000",
+      "chrome_duration_sec": 4.337,
+      "website_duration_sec": 2.934,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 20:48:36.755000",
+      "chrome_duration_sec": 10.194,
+      "website_duration_sec": 7.219,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 21:43:51.964000",
+      "chrome_duration_sec": 17.18,
+      "website_duration_sec": 8.386,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 21:44:13.384000",
+      "chrome_duration_sec": 2.521,
+      "website_duration_sec": 1.962,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 21:54:29.269000",
+      "chrome_duration_sec": 6.571,
+      "website_duration_sec": 4.199,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 21:54:47.610000",
+      "chrome_duration_sec": 12.39,
+      "website_duration_sec": 6.418,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 21:57:45.625000",
+      "chrome_duration_sec": 8.874,
+      "website_duration_sec": 5.194,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 21:59:07.431000",
+      "chrome_duration_sec": 8.147,
+      "website_duration_sec": 5.294,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 22:06:13.970000",
+      "chrome_duration_sec": 9.053,
+      "website_duration_sec": 3.689,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 22:57:20.962000",
+      "chrome_duration_sec": 16.253,
+      "website_duration_sec": 8.906,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 22:57:48.422000",
+      "chrome_duration_sec": 15.75,
+      "website_duration_sec": 8.489,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 22:58:13.455000",
+      "chrome_duration_sec": 5.62,
+      "website_duration_sec": 2.427,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:03:14.826000",
+      "chrome_duration_sec": 8.736,
+      "website_duration_sec": 6.2509999999999994,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:05:00.680000",
+      "chrome_duration_sec": 3.922,
+      "website_duration_sec": 1.672,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:05:45.815000",
+      "chrome_duration_sec": 6.783,
+      "website_duration_sec": 4.718,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:05:54.639000",
+      "chrome_duration_sec": 6.336,
+      "website_duration_sec": 2.968,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:08:16.716000",
+      "chrome_duration_sec": 5.418,
+      "website_duration_sec": 4.059,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:08:32",
+      "chrome_duration_sec": 2.333,
+      "website_duration_sec": 1.754,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:08:34.520000",
+      "chrome_duration_sec": 9.641,
+      "website_duration_sec": 7.263,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:10:28.902000",
+      "chrome_duration_sec": 9.127,
+      "website_duration_sec": 4.734,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:11:31.233000",
+      "chrome_duration_sec": 20.611,
+      "website_duration_sec": 10.967,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:14:14.107000",
+      "chrome_duration_sec": 13.445,
+      "website_duration_sec": 5.632,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:15:15.637000",
+      "chrome_duration_sec": 3.414,
+      "website_duration_sec": 2.174,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:15:28.189000",
+      "chrome_duration_sec": 18.313,
+      "website_duration_sec": 7.149,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:15:55.099000",
+      "chrome_duration_sec": 3.744,
+      "website_duration_sec": 1.63,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:18:54.507000",
+      "chrome_duration_sec": 1.963,
+      "website_duration_sec": 1.325,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:19:05.234000",
+      "chrome_duration_sec": 14.068,
+      "website_duration_sec": 8.251,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:20:24.676000",
+      "chrome_duration_sec": 1.891,
+      "website_duration_sec": 1.306,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:20:27.275000",
+      "chrome_duration_sec": 14.198,
+      "website_duration_sec": 5.452,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:28:13.166000",
+      "chrome_duration_sec": 29.497,
+      "website_duration_sec": 12.547,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:28:45.807000",
+      "chrome_duration_sec": 7.454,
+      "website_duration_sec": 5.246,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:40:23.725000",
+      "chrome_duration_sec": 4.953,
+      "website_duration_sec": 3.673,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:41:47.056000",
+      "chrome_duration_sec": 2.647,
+      "website_duration_sec": 1.367,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:41:51.754000",
+      "chrome_duration_sec": 1.926,
+      "website_duration_sec": 1.404,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:41:55.964000",
+      "chrome_duration_sec": 104.907,
+      "website_duration_sec": 63.207,
+      "website_rows": 7
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:53:09.062000",
+      "chrome_duration_sec": 3.499,
+      "website_duration_sec": 2.323,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-11-30 23:53:18.288000",
+      "chrome_duration_sec": 13.312,
+      "website_duration_sec": 10.38,
+      "website_rows": 4
+    },
+    {
+      "chrome_timestamp": "2026-12-01 00:07:37.408000",
+      "chrome_duration_sec": 1.836,
+      "website_duration_sec": 1.116,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-12-01 00:34:17.390000",
+      "chrome_duration_sec": 42.61,
+      "website_duration_sec": 23.121,
+      "website_rows": 3
+    },
+    {
+      "chrome_timestamp": "2026-12-01 00:35:00",
+      "chrome_duration_sec": 32.728,
+      "website_duration_sec": 15.931999999999999,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-12-01 08:53:53.413000",
+      "chrome_duration_sec": 4.757,
+      "website_duration_sec": 2.629,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-12-01 08:56:32.116000",
+      "chrome_duration_sec": 46.944,
+      "website_duration_sec": 26.651,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-12-01 08:57:34.124000",
+      "chrome_duration_sec": 39.126,
+      "website_duration_sec": 30.18,
+      "website_rows": 4
+    },
+    {
+      "chrome_timestamp": "2026-12-01 08:58:18.137000",
+      "chrome_duration_sec": 17.236,
+      "website_duration_sec": 7.029,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-12-01 08:59:19.696000",
+      "chrome_duration_sec": 15.509,
+      "website_duration_sec": 6.567,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:02:24.204000",
+      "chrome_duration_sec": 6.794,
+      "website_duration_sec": 3.785,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:05:00",
+      "chrome_duration_sec": 42.885,
+      "website_duration_sec": 16.855,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:06:10.700000",
+      "chrome_duration_sec": 6.849,
+      "website_duration_sec": 4.331,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:07:35.192000",
+      "chrome_duration_sec": 10.62,
+      "website_duration_sec": 8.203,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:07:47.734000",
+      "chrome_duration_sec": 30.12,
+      "website_duration_sec": 11.663,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:08:23.738000",
+      "chrome_duration_sec": 12.209,
+      "website_duration_sec": 6.228,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:11:20.379000",
+      "chrome_duration_sec": 219.621,
+      "website_duration_sec": 93.191,
+      "website_rows": 6
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:15:00",
+      "chrome_duration_sec": 97.816,
+      "website_duration_sec": 71.27799999999999,
+      "website_rows": 7
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:17:40.233000",
+      "chrome_duration_sec": 139.767,
+      "website_duration_sec": 61.755,
+      "website_rows": 5
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:20:00",
+      "chrome_duration_sec": 89.924,
+      "website_duration_sec": 62.82599999999999,
+      "website_rows": 7
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:21:58.745000",
+      "chrome_duration_sec": 214.359,
+      "website_duration_sec": 127.687,
+      "website_rows": 11
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:25:41.430000",
+      "chrome_duration_sec": 90.565,
+      "website_duration_sec": 53.14,
+      "website_rows": 3
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:27:15.876000",
+      "chrome_duration_sec": 25.311,
+      "website_duration_sec": 12.414000000000001,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:27:41.287000",
+      "chrome_duration_sec": 454.37,
+      "website_duration_sec": 141.544,
+      "website_rows": 12
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:35:15.757000",
+      "chrome_duration_sec": 109.34,
+      "website_duration_sec": 70.169,
+      "website_rows": 8
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:37:06.817000",
+      "chrome_duration_sec": 132.914,
+      "website_duration_sec": 82.349,
+      "website_rows": 8
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:49:35.268000",
+      "chrome_duration_sec": 5.489,
+      "website_duration_sec": 3.031,
+      "website_rows": 1
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:50:03.587000",
+      "chrome_duration_sec": 237.492,
+      "website_duration_sec": 139.167,
+      "website_rows": 11
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:55:05.615000",
+      "chrome_duration_sec": 39.638,
+      "website_duration_sec": 15.422,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-12-01 09:55:50.668000",
+      "chrome_duration_sec": 19.79,
+      "website_duration_sec": 11.861,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-12-01 10:04:19.072000",
+      "chrome_duration_sec": 16.244,
+      "website_duration_sec": 9.885,
+      "website_rows": 2
+    },
+    {
+      "chrome_timestamp": "2026-12-01 10:09:40.557000",
+      "chrome_duration_sec": 13.213,
+      "website_duration_sec": 8.161,
+      "website_rows": 1
+    }
+  ]
+}

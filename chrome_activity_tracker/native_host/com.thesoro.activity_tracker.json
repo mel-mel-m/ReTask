@@ -1,0 +1,9 @@
+{
+  "name": "com.thesoro.activity_tracker",
+  "description": "Local bridge for Activity Website Tracker",
+  "path": "C:\\Users\\khaji\\OneDrive\\\uc11c\uc6b8\uacfc\uace0\\\uc815\ubcf4\\ReTask\\chrome_activity_tracker\\native_host\\dist\\host.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://lndmmoihkdkcdfenicfgcongchbffkke/"
+  ]
+}

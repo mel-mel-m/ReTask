@@ -1,0 +1,1001 @@
+timestamp,source,name,duration_sec,task_label,data_origin,participant_id
+2026-11-11 19:03:00,website,youtube.com,67.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:04:07,website,khanacademy.org,37.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:04:46,website,khanacademy.org,38.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:05:25,website,youtube.com,38.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:06:05,website,khanacademy.org,46.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:06:52,website,youtube.com,56.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:07:48,website,drive.google.com,75.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:09:05,website,drive.google.com,8.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:09:30,website,quizlet.com,95.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:11:05,website,ebs.co.kr,100.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:12:46,website,ebs.co.kr,120.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:14:48,program,Notepad.exe,30.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:15:18,website,notion.so,65.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:16:24,website,drive.google.com,13.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:16:37,program,WINWORD.EXE,30.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:17:08,website,quizlet.com,35.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:17:45,program,Obsidian.exe,30.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:18:15,website,quizlet.com,24.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:18:39,website,keep.google.com,110.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:20:31,website,khanacademy.org,29.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:21:00,program,SumatraPDF.exe,30.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:21:30,website,quizlet.com,22.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:21:52,website,quizlet.com,25.0,"[""exam_review"", ""reading""]",synthetic,student_01
+2026-11-11 19:22:19,website,ebs.co.kr,63.0,"[""exam_review"", ""language_study""]",synthetic,student_01
+2026-11-11 19:23:23,website,drive.google.com,44.0,"[""exam_review"", ""language_study""]",synthetic,student_01
+2026-11-11 19:24:09,website,drive.google.com,23.0,"[""exam_review"", ""language_study""]",synthetic,student_01
+2026-11-11 19:24:32,website,drive.google.com,36.0,"[""exam_review"", ""language_study""]",synthetic,student_01
+2026-11-11 19:25:08,program,SumatraPDF.exe,19.0,"[""exam_review"", ""language_study""]",synthetic,student_01
+2026-11-11 19:25:27,website,khanacademy.org,44.0,"[""exam_review"", ""language_study""]",synthetic,student_01
+2026-11-11 19:26:12,website,youtube.com,22.0,"[""exam_review"", ""language_study""]",synthetic,student_01
+2026-11-11 19:26:36,website,quizlet.com,38.0,"[""exam_review"", ""language_study""]",synthetic,student_01
+2026-11-11 19:27:14,website,quizlet.com,34.0,"[""exam_review"", ""language_study""]",synthetic,student_01
+2026-11-11 19:27:48,website,quizlet.com,68.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:28:56,website,quizlet.com,80.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:30:16,website,quizlet.com,55.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:31:11,website,quizlet.com,71.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:32:24,website,quizlet.com,76.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:33:40,website,khanacademy.org,15.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:33:56,website,google.com,101.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:35:38,website,google.com,157.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:38:15,website,khanacademy.org,24.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:38:41,program,SumatraPDF.exe,11.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:39:16,website,quizlet.com,35.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:39:51,website,quizlet.com,28.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:40:20,website,quizlet.com,39.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:41:00,website,google.com,66.0,"[""exam_review""]",synthetic,student_01
+2026-11-11 19:42:06,website,khanacademy.org,32.0,"[""exam_review""]",synthetic,student_01
+2026-11-12 19:29:00,website,drive.google.com,25.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-12 19:29:25,program,Obsidian.exe,30.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-12 19:29:56,program,OneNote.exe,30.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-12 19:30:27,program,OneNote.exe,21.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-12 19:30:48,website,khanacademy.org,76.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-12 19:32:04,website,drive.google.com,31.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-12 19:32:35,website,notion.so,113.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-12 19:34:28,website,office.com,52.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:35:20,website,office.com,108.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:38:26,website,discord.com,25.0,"[""communication""]",synthetic,student_01
+2026-11-12 19:38:51,website,discord.com,15.0,"[""communication""]",synthetic,student_01
+2026-11-12 19:39:06,website,discord.com,17.0,"[""communication""]",synthetic,student_01
+2026-11-12 19:39:23,website,teams.microsoft.com,41.0,"[""communication""]",synthetic,student_01
+2026-11-12 19:40:04,website,docs.google.com,192.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:43:17,website,drive.google.com,126.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:45:25,website,khanacademy.org,109.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:47:33,program,WINWORD.EXE,26.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:47:59,program,Obsidian.exe,30.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:48:29,website,youtube.com,122.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:50:32,website,youtube.com,66.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:51:38,website,youtube.com,35.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:52:13,website,youtube.com,98.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:53:51,program,chrome.exe,30.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:54:22,website,classroom.google.com,45.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:55:07,website,drive.google.com,87.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:56:39,website,drive.google.com,23.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:57:02,program,SumatraPDF.exe,30.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:57:32,website,youtube.com,17.0,"[""homework""]",synthetic,student_01
+2026-11-12 19:57:49,website,youtube.com,77.0,"[""homework"", ""reading""]",synthetic,student_01
+2026-11-12 19:59:08,program,chrome.exe,30.0,"[""homework"", ""reading""]",synthetic,student_01
+2026-11-12 20:23:38,website,search.naver.com,30.0,"[""system_maintenance""]",synthetic,student_01
+2026-11-12 20:24:08,website,search.naver.com,46.0,"[""system_maintenance""]",synthetic,student_01
+2026-11-12 20:24:58,website,google.com,31.0,"[""system_maintenance""]",synthetic,student_01
+2026-11-12 20:25:29,website,search.naver.com,23.0,"[""system_maintenance""]",synthetic,student_01
+2026-11-12 20:25:53,website,search.naver.com,14.0,"[""system_maintenance""]",synthetic,student_01
+2026-11-12 20:28:31,website,coupang.com,27.0,"[""online_shopping""]",synthetic,student_01
+2026-11-12 20:28:58,website,coupang.com,60.0,"[""online_shopping""]",synthetic,student_01
+2026-11-12 20:29:58,website,youtube.com,80.0,"[""online_shopping""]",synthetic,student_01
+2026-11-12 20:31:18,website,youtube.com,23.0,"[""online_shopping""]",synthetic,student_01
+2026-11-12 20:31:42,website,youtube.com,133.0,"[""online_shopping""]",synthetic,student_01
+2026-11-12 20:33:55,website,docs.google.com,54.0,"[""online_shopping""]",synthetic,student_01
+2026-11-12 20:34:50,website,docs.google.com,23.0,"[""online_shopping""]",synthetic,student_01
+2026-11-12 20:35:13,website,docs.google.com,48.0,"[""online_shopping""]",synthetic,student_01
+2026-11-13 19:16:00,website,drive.google.com,14.0,"[""data_analysis""]",synthetic,student_01
+2026-11-13 19:16:14,website,colab.research.google.com,35.0,"[""data_analysis""]",synthetic,student_01
+2026-11-13 19:30:49,website,canva.com,45.0,"[""design""]",synthetic,student_01
+2026-11-13 19:31:34,website,search.naver.com,25.0,"[""design""]",synthetic,student_01
+2026-11-13 19:32:00,website,fonts.google.com,8.0,"[""design""]",synthetic,student_01
+2026-11-13 19:32:09,website,reddit.com,30.0,"[""design""]",synthetic,student_01
+2026-11-13 19:32:43,website,search.naver.com,29.0,"[""design""]",synthetic,student_01
+2026-11-13 19:33:12,website,fonts.google.com,17.0,"[""design""]",synthetic,student_01
+2026-11-13 19:33:29,website,drive.google.com,58.0,"[""design""]",synthetic,student_01
+2026-11-13 19:34:27,website,drive.google.com,42.0,"[""design""]",synthetic,student_01
+2026-11-13 19:35:09,website,canva.com,68.0,"[""design""]",synthetic,student_01
+2026-11-13 19:56:17,website,docs.google.com,84.0,"[""language_study""]",synthetic,student_01
+2026-11-13 19:57:42,website,docs.google.com,59.0,"[""language_study""]",synthetic,student_01
+2026-11-13 19:58:43,program,Anki.exe,30.0,"[""language_study""]",synthetic,student_01
+2026-11-13 19:59:13,program,OneNote.exe,30.0,"[""language_study""]",synthetic,student_01
+2026-11-13 19:59:43,program,OneNote.exe,30.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:00:15,website,drive.google.com,50.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:01:05,website,duolingo.com,15.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:01:21,website,duolingo.com,42.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:02:04,program,Obsidian.exe,30.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:02:35,website,dictionary.cambridge.org,16.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:02:53,website,translate.google.com,20.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:03:13,website,google.com,115.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:05:10,website,google.com,67.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:06:18,website,drive.google.com,119.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:08:33,website,drive.google.com,60.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:09:33,website,google.com,149.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:12:02,website,google.com,13.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:12:15,program,Anki.exe,8.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:12:25,website,google.com,22.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:12:47,program,explorer.exe,30.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:13:21,website,youtube.com,47.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:14:10,website,docs.google.com,53.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:15:03,website,google.com,48.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:15:51,website,translate.google.com,106.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:17:38,website,translate.google.com,21.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:18:00,website,drive.google.com,31.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:18:31,website,youtube.com,73.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:19:44,website,google.com,57.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:20:42,website,youtube.com,90.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:22:12,website,dictionary.cambridge.org,14.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:22:26,website,dictionary.cambridge.org,125.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:24:31,website,google.com,165.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:27:16,website,youtube.com,291.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:32:07,website,dictionary.cambridge.org,175.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:35:03,website,youtube.com,123.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:37:06,website,youtube.com,113.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:38:59,website,duolingo.com,179.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:41:58,website,twitch.tv,114.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:43:52,website,duolingo.com,77.0,"[""language_study""]",synthetic,student_01
+2026-11-13 20:45:11,website,twitch.tv,92.0,"[""language_study""]",synthetic,student_01
+2026-11-14 15:15:00,website,docs.python.org,24.0,"[""coding""]",synthetic,student_01
+2026-11-14 15:15:24,website,docs.python.org,51.0,"[""coding""]",synthetic,student_01
+2026-11-14 15:16:15,website,drive.google.com,50.0,"[""coding""]",synthetic,student_01
+2026-11-14 15:17:05,website,youtube.com,63.0,"[""coding""]",synthetic,student_01
+2026-11-14 15:18:09,website,youtube.com,318.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:23:28,website,youtube.com,39.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:24:07,website,youtube.com,64.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:25:12,website,youtube.com,15.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:25:28,website,youtube.com,51.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:26:19,website,docs.google.com,48.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:27:07,website,colab.research.google.com,47.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:27:55,program,Code.exe,30.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:28:26,program,EXCEL.EXE,30.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:28:57,website,stackoverflow.com,33.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:29:30,program,KakaoTalk.exe,30.0,"[""coding"", ""research""]",synthetic,student_01
+2026-11-14 15:30:58,website,netflix.com,80.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 15:32:20,website,twitch.tv,54.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 15:33:14,website,twitch.tv,253.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 15:37:27,website,youtube.com,169.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 15:40:17,website,youtube.com,136.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 15:42:33,program,vlc.exe,30.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 15:43:03,website,stackoverflow.com,22.0,"[""coding""]",synthetic,student_01
+2026-11-14 15:43:25,website,stackoverflow.com,105.0,"[""coding""]",synthetic,student_01
+2026-11-14 15:45:11,website,discord.com,5.0,"[""coding""]",synthetic,student_01
+2026-11-14 15:45:16,website,discord.com,19.0,"[""coding""]",synthetic,student_01
+2026-11-14 15:56:35,program,chrome.exe,30.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 15:57:05,website,netflix.com,53.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 15:57:59,website,youtube.com,95.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 15:59:36,website,youtube.com,20.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 15:59:57,website,youtube.com,80.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 16:01:19,website,youtube.com,57.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 16:02:16,website,netflix.com,92.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 16:03:49,website,reddit.com,46.0,"[""entertainment""]",synthetic,student_01
+2026-11-14 16:07:34,website,drive.google.com,50.0,"[""planning""]",synthetic,student_01
+2026-11-14 16:08:24,website,calendar.google.com,61.0,"[""planning""]",synthetic,student_01
+2026-11-14 16:09:27,website,docs.google.com,37.0,"[""planning""]",synthetic,student_01
+2026-11-14 16:10:06,website,notion.so,63.0,"[""planning""]",synthetic,student_01
+2026-11-14 16:11:09,website,todoist.com,47.0,"[""planning""]",synthetic,student_01
+2026-11-14 16:11:57,program,WINWORD.EXE,13.0,"[""planning""]",synthetic,student_01
+2026-11-14 16:12:21,program,Notepad.exe,30.0,"[""planning""]",synthetic,student_01
+2026-11-15 14:05:00,website,arxiv.org,52.0,"[""reading""]",synthetic,student_01
+2026-11-15 14:05:53,program,chrome.exe,30.0,"[""reading""]",synthetic,student_01
+2026-11-15 14:06:25,website,google.com,131.0,"[""reading""]",synthetic,student_01
+2026-11-15 14:08:57,website,google.com,139.0,"[""reading""]",synthetic,student_01
+2026-11-15 14:11:16,program,Kindle.exe,30.0,"[""reading""]",synthetic,student_01
+2026-11-15 14:11:47,website,youtube.com,170.0,"[""reading""]",synthetic,student_01
+2026-11-15 14:14:39,website,youtube.com,76.0,"[""reading""]",synthetic,student_01
+2026-11-15 14:17:15,website,discord.com,25.0,"[""communication""]",synthetic,student_01
+2026-11-15 14:17:40,program,Discord.exe,30.0,"[""communication""]",synthetic,student_01
+2026-11-15 14:18:10,website,mail.google.com,12.0,"[""communication""]",synthetic,student_01
+2026-11-15 14:35:22,website,sheets.google.com,117.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:37:19,website,docs.google.com,230.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:41:10,program,WindowsTerminal.exe,30.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:41:46,website,docs.python.org,53.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:42:39,website,github.com,51.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:43:30,website,sheets.google.com,34.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:44:06,website,sheets.google.com,129.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:46:16,website,sheets.google.com,134.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:48:30,website,drive.google.com,35.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:49:07,program,Code.exe,30.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:49:37,program,WINWORD.EXE,30.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:50:08,program,Code.exe,30.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:50:39,website,google.com,256.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:55:07,program,WindowsTerminal.exe,30.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:55:49,website,youtube.com,57.0,"[""coding""]",synthetic,student_01
+2026-11-15 14:57:03,website,youtube.com,108.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 14:58:51,website,youtube.com,202.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:02:14,website,youtube.com,54.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:03:09,website,youtube.com,56.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:04:06,website,stackoverflow.com,127.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:06:13,website,stackoverflow.com,45.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:06:59,website,stackoverflow.com,51.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:07:51,website,stackoverflow.com,72.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:09:03,website,pypi.org,16.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:09:20,website,github.com,67.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:10:28,website,drive.google.com,159.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:13:08,program,WindowsTerminal.exe,30.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:13:40,website,drive.google.com,68.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:14:48,program,EXCEL.EXE,27.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:15:16,website,docs.python.org,13.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-15 15:15:29,website,notion.so,11.0,"[""coding""]",synthetic,student_01
+2026-11-15 15:16:02,program,OUTLOOK.EXE,30.0,"[""coding""]",synthetic,student_01
+2026-11-15 15:16:33,website,classroom.google.com,10.0,"[""coding""]",synthetic,student_01
+2026-11-15 15:16:43,website,reddit.com,41.0,"[""coding""]",synthetic,student_01
+2026-11-15 15:17:24,website,reddit.com,39.0,"[""coding""]",synthetic,student_01
+2026-11-15 15:18:03,website,search.naver.com,9.0,"[""coding""]",synthetic,student_01
+2026-11-15 15:18:12,website,google.com,18.0,"[""coding""]",synthetic,student_01
+2026-11-15 15:18:31,website,reddit.com,19.0,"[""coding""]",synthetic,student_01
+2026-11-16 18:04:00,website,docs.google.com,160.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:06:40,website,youtube.com,133.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:08:54,website,youtube.com,49.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:09:43,website,ebs.co.kr,47.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:10:30,website,classroom.google.com,82.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:11:52,website,ebs.co.kr,36.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:12:29,website,mail.google.com,46.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:13:17,website,classroom.google.com,42.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:13:59,website,classroom.google.com,47.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:14:46,website,classroom.google.com,42.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:15:28,website,classroom.google.com,92.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-16 18:18:42,website,classroom.google.com,93.0,"[""communication""]",synthetic,student_01
+2026-11-16 18:20:16,website,discord.com,34.0,"[""communication""]",synthetic,student_01
+2026-11-16 18:20:50,website,discord.com,17.0,"[""communication""]",synthetic,student_01
+2026-11-16 18:21:07,website,discord.com,38.0,"[""communication""]",synthetic,student_01
+2026-11-16 18:21:46,website,khanacademy.org,46.0,"[""homework""]",synthetic,student_01
+2026-11-16 18:22:32,program,SumatraPDF.exe,30.0,"[""homework""]",synthetic,student_01
+2026-11-16 18:23:03,website,notion.so,107.0,"[""homework""]",synthetic,student_01
+2026-11-16 18:24:50,website,wikipedia.org,39.0,"[""homework""]",synthetic,student_01
+2026-11-16 18:25:29,website,google.com,90.0,"[""homework""]",synthetic,student_01
+2026-11-16 18:26:59,website,google.com,40.0,"[""homework""]",synthetic,student_01
+2026-11-16 18:27:39,program,SumatraPDF.exe,30.0,"[""homework""]",synthetic,student_01
+2026-11-16 18:38:09,website,google.com,58.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:39:07,website,google.com,75.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:40:23,website,reddit.com,108.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:42:12,website,twitch.tv,177.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:45:09,website,twitch.tv,160.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:47:51,website,reddit.com,40.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:48:32,website,reddit.com,87.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:49:59,website,youtube.com,34.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:50:35,website,search.naver.com,31.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:51:07,program,chrome.exe,30.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:51:37,website,youtube.com,23.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:52:10,website,youtube.com,41.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:52:51,website,youtube.com,81.0,"[""language_study""]",synthetic,student_01
+2026-11-16 18:54:12,website,youtube.com,7.0,"[""language_study""]",synthetic,student_01
+2026-11-16 19:15:19,website,reddit.com,33.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:15:52,website,reddit.com,33.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:16:26,website,google.com,28.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:17:06,website,khanacademy.org,58.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:18:04,website,classroom.google.com,83.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:19:28,website,drive.google.com,9.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:19:37,program,WINWORD.EXE,30.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:20:07,program,SumatraPDF.exe,30.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:20:45,program,SumatraPDF.exe,6.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:20:51,website,docs.google.com,9.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:21:00,program,WINWORD.EXE,30.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:21:30,website,classroom.google.com,79.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:22:50,website,classroom.google.com,50.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:23:40,website,drive.google.com,29.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:24:09,website,office.com,57.0,"[""homework""]",synthetic,student_01
+2026-11-16 19:25:07,website,classroom.google.com,12.0,"[""homework""]",synthetic,student_01
+2026-11-17 17:28:00,program,Obsidian.exe,30.0,"[""reading""]",synthetic,student_01
+2026-11-17 17:28:30,website,gutenberg.org,116.0,"[""reading""]",synthetic,student_01
+2026-11-17 17:30:26,website,gutenberg.org,112.0,"[""reading""]",synthetic,student_01
+2026-11-17 17:32:18,website,drive.google.com,113.0,"[""reading""]",synthetic,student_01
+2026-11-17 17:34:13,website,google.com,142.0,"[""reading""]",synthetic,student_01
+2026-11-17 17:36:36,program,SumatraPDF.exe,30.0,"[""reading""]",synthetic,student_01
+2026-11-17 17:37:06,program,chrome.exe,30.0,"[""reading""]",synthetic,student_01
+2026-11-17 17:49:36,website,drive.google.com,22.0,"[""homework""]",synthetic,student_01
+2026-11-17 17:49:58,website,drive.google.com,45.0,"[""homework""]",synthetic,student_01
+2026-11-17 17:50:44,program,SumatraPDF.exe,17.0,"[""homework""]",synthetic,student_01
+2026-11-17 17:51:13,website,youtube.com,123.0,"[""homework""]",synthetic,student_01
+2026-11-17 17:53:16,website,youtube.com,107.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 17:55:03,website,ebs.co.kr,43.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 17:55:46,website,ebs.co.kr,129.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 17:57:55,website,drive.google.com,79.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 17:59:15,website,khanacademy.org,39.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 17:59:55,website,google.com,18.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 18:00:13,website,classroom.google.com,9.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 18:00:22,website,classroom.google.com,45.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 18:01:07,website,ebs.co.kr,9.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 18:01:17,website,ebs.co.kr,71.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 18:02:28,website,drive.google.com,14.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 18:02:44,website,drive.google.com,83.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 18:04:08,website,docs.google.com,25.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 18:04:33,website,docs.google.com,72.0,"[""homework"", ""writing""]",synthetic,student_01
+2026-11-17 18:05:47,website,keep.google.com,155.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:08:22,website,docs.google.com,11.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:08:33,website,docs.google.com,54.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:09:28,website,khanacademy.org,105.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:11:13,website,khanacademy.org,41.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:11:54,website,drive.google.com,106.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:13:41,website,drive.google.com,124.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:15:47,website,ebs.co.kr,88.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:17:15,program,WINWORD.EXE,30.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:17:47,website,drive.google.com,42.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:18:31,website,drive.google.com,68.0,"[""coding"", ""homework""]",synthetic,student_01
+2026-11-17 18:19:41,website,drive.google.com,37.0,"[""homework"", ""reading""]",synthetic,student_01
+2026-11-17 18:20:18,website,drive.google.com,46.0,"[""homework"", ""reading""]",synthetic,student_01
+2026-11-17 18:22:02,website,youtube.com,197.0,"[""entertainment""]",synthetic,student_01
+2026-11-17 18:25:19,website,google.com,28.0,"[""entertainment""]",synthetic,student_01
+2026-11-17 18:25:49,website,youtube.com,10.0,"[""entertainment""]",synthetic,student_01
+2026-11-17 18:26:00,website,youtube.com,143.0,"[""entertainment""]",synthetic,student_01
+2026-11-17 18:28:35,website,google.com,28.0,"[""entertainment""]",synthetic,student_01
+2026-11-17 18:41:03,website,google.com,56.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-17 18:41:59,website,google.com,74.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-17 18:43:13,website,github.com,45.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-17 18:43:59,website,github.com,60.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-17 18:45:00,website,drive.google.com,101.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-17 18:46:41,website,drive.google.com,89.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-17 18:48:11,website,github.com,85.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-17 18:49:37,website,docs.google.com,22.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-17 18:49:59,program,EXCEL.EXE,30.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-17 18:50:58,website,docs.python.org,257.0,"[""coding"", ""data_analysis""]",synthetic,student_01
+2026-11-11 19:01:00,website,reddit.com,43.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:01:44,website,reddit.com,17.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:02:01,website,search.naver.com,37.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:02:38,website,search.naver.com,55.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:03:34,website,wikipedia.org,6.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:03:40,website,wikipedia.org,22.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:04:02,website,khanacademy.org,36.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:04:38,website,notion.so,58.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:05:38,program,SumatraPDF.exe,30.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:06:09,website,docs.google.com,35.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:06:44,website,classroom.google.com,67.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:07:52,program,OneNote.exe,30.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:08:22,website,khanacademy.org,80.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:09:43,website,docs.google.com,38.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:10:21,website,docs.google.com,7.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:10:29,website,docs.google.com,20.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:10:49,website,docs.google.com,52.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:11:42,website,docs.google.com,22.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:12:04,website,docs.google.com,11.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:12:16,program,SumatraPDF.exe,30.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:12:46,program,SumatraPDF.exe,30.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:13:18,website,classroom.google.com,35.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:13:54,website,khanacademy.org,37.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:14:33,website,docs.google.com,35.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:15:08,website,ebs.co.kr,61.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:16:10,website,ebs.co.kr,67.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:17:19,website,notion.so,27.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:17:46,website,notion.so,10.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:17:56,website,notion.so,8.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:18:06,website,ebs.co.kr,18.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:18:32,website,google.com,137.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:20:49,website,google.com,135.0,"[""coding"", ""homework""]",synthetic,student_02
+2026-11-11 19:23:04,website,google.com,46.0,"[""coding"", ""homework""]",synthetic,student_02
+2026-11-11 19:23:50,website,google.com,145.0,"[""coding"", ""homework""]",synthetic,student_02
+2026-11-11 19:26:15,website,ebs.co.kr,78.0,"[""coding"", ""homework""]",synthetic,student_02
+2026-11-11 19:27:34,website,ebs.co.kr,77.0,"[""coding"", ""homework""]",synthetic,student_02
+2026-11-11 19:29:00,website,youtube.com,194.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:32:15,website,drive.google.com,18.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:32:34,website,drive.google.com,121.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:34:36,website,google.com,77.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:35:54,website,google.com,69.0,"[""homework""]",synthetic,student_02
+2026-11-11 19:37:03,website,search.naver.com,10.0,"[""homework""]",synthetic,student_02
+2026-11-11 20:01:13,website,stackoverflow.com,48.0,"[""coding""]",synthetic,student_02
+2026-11-12 19:34:00,website,google.com,77.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-12 19:35:17,website,google.com,157.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-12 19:37:55,program,WINWORD.EXE,30.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-12 19:38:26,website,drive.google.com,34.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-12 19:39:12,website,drive.google.com,55.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-12 19:40:07,website,drive.google.com,17.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-12 19:40:24,program,EXCEL.EXE,24.0,"[""coding"", ""data_analysis"", ""research""]",synthetic,student_02
+2026-11-12 19:40:49,program,EXCEL.EXE,30.0,"[""coding"", ""data_analysis"", ""research""]",synthetic,student_02
+2026-11-12 19:41:20,program,EXCEL.EXE,30.0,"[""coding"", ""data_analysis"", ""research""]",synthetic,student_02
+2026-11-12 19:42:04,website,drive.google.com,33.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-12 19:42:39,website,drive.google.com,37.0,"[""research""]",synthetic,student_02
+2026-11-12 19:43:43,website,sheets.google.com,122.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-12 19:46:00,website,docs.google.com,37.0,"[""research""]",synthetic,student_02
+2026-11-12 19:46:38,program,OneNote.exe,30.0,"[""research""]",synthetic,student_02
+2026-11-12 19:47:09,website,docs.google.com,22.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:47:32,program,Obsidian.exe,30.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:48:02,website,notion.so,19.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:48:33,website,arxiv.org,28.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:49:02,website,notion.so,83.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:50:25,website,notion.so,80.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:51:45,website,drive.google.com,116.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:53:43,program,Notepad.exe,30.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:54:14,program,Notepad.exe,30.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:54:44,website,drive.google.com,34.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:55:19,website,nist.gov,74.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:56:33,program,Code.exe,26.0,"[""coding"", ""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:57:01,program,Code.exe,30.0,"[""coding"", ""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:57:32,program,Code.exe,30.0,"[""coding"", ""presentation"", ""research""]",synthetic,student_02
+2026-11-12 19:58:30,program,SumatraPDF.exe,30.0,"[""communication""]",synthetic,student_02
+2026-11-12 19:59:00,website,notion.so,43.0,"[""communication""]",synthetic,student_02
+2026-11-12 19:59:44,website,notion.so,42.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:00:26,program,SumatraPDF.exe,30.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:00:58,website,github.com,31.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-12 20:26:29,website,drive.google.com,40.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:27:09,website,wikipedia.org,31.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:27:55,website,discord.com,61.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:29:13,website,discord.com,36.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:29:50,website,discord.com,5.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:29:55,program,KakaoTalk.exe,30.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:30:26,website,discord.com,10.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:30:36,website,teams.microsoft.com,36.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:31:13,program,KakaoTalk.exe,30.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:31:43,website,discord.com,52.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:32:35,website,mail.google.com,21.0,"[""communication""]",synthetic,student_02
+2026-11-12 20:32:56,website,mail.google.com,75.0,"[""communication""]",synthetic,student_02
+2026-11-13 19:11:00,website,science.org,30.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-13 19:11:30,website,scholar.google.com,152.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-13 19:14:02,website,docs.google.com,55.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-13 19:14:58,website,scholar.google.com,29.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-13 19:15:29,website,drive.google.com,34.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-13 19:16:05,website,search.naver.com,45.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-13 19:16:50,website,search.naver.com,37.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-13 19:17:27,website,search.naver.com,65.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-13 19:18:32,website,youtube.com,7.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-13 19:32:39,website,github.com,55.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:33:38,website,drive.google.com,93.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:35:12,website,sheets.google.com,76.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:36:28,website,slides.google.com,27.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:36:55,website,slides.google.com,39.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:37:34,program,Code.exe,17.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:37:52,program,Photos.exe,30.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:38:22,website,docs.google.com,230.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:42:12,program,WindowsTerminal.exe,30.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:42:43,website,google.com,36.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:43:19,website,canva.com,27.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-13 19:43:46,website,canva.com,39.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-13 19:44:26,website,google.com,42.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:45:08,website,docs.google.com,26.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:45:34,website,drive.google.com,21.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:45:56,website,canva.com,23.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-13 19:46:20,website,docs.google.com,49.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-13 19:47:09,program,WINWORD.EXE,13.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-13 19:47:23,program,WINWORD.EXE,30.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-13 19:49:19,website,teams.microsoft.com,16.0,"[""communication""]",synthetic,student_02
+2026-11-13 19:49:35,website,discord.com,81.0,"[""communication""]",synthetic,student_02
+2026-11-13 19:50:57,website,discord.com,54.0,"[""communication""]",synthetic,student_02
+2026-11-13 19:51:51,website,drive.google.com,28.0,"[""communication""]",synthetic,student_02
+2026-11-13 19:52:19,website,drive.google.com,38.0,"[""communication""]",synthetic,student_02
+2026-11-13 19:52:57,program,Code.exe,30.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:53:28,website,sheets.google.com,97.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:55:05,website,slides.google.com,42.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:55:48,website,canva.com,89.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-13 19:57:18,website,docs.google.com,55.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:58:14,website,slides.google.com,104.0,"[""presentation""]",synthetic,student_02
+2026-11-13 19:59:59,website,slides.google.com,59.0,"[""presentation""]",synthetic,student_02
+2026-11-13 20:00:58,program,Code.exe,30.0,"[""presentation""]",synthetic,student_02
+2026-11-13 20:01:29,website,canva.com,22.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-13 20:01:51,website,unsplash.com,39.0,"[""presentation""]",synthetic,student_02
+2026-11-13 20:02:31,website,classroom.google.com,12.0,"[""presentation""]",synthetic,student_02
+2026-11-13 20:02:43,program,KakaoTalk.exe,30.0,"[""presentation""]",synthetic,student_02
+2026-11-13 20:03:14,program,Photos.exe,30.0,"[""presentation""]",synthetic,student_02
+2026-11-13 20:03:46,website,discord.com,52.0,"[""presentation""]",synthetic,student_02
+2026-11-13 20:04:38,program,EXCEL.EXE,30.0,"[""presentation""]",synthetic,student_02
+2026-11-13 20:05:09,website,maps.google.com,36.0,"[""presentation""]",synthetic,student_02
+2026-11-13 20:05:45,website,maps.google.com,38.0,"[""presentation""]",synthetic,student_02
+2026-11-13 20:24:23,program,Notepad.exe,30.0,"[""exam_review""]",synthetic,student_02
+2026-11-13 20:24:55,program,Obsidian.exe,30.0,"[""exam_review""]",synthetic,student_02
+2026-11-13 20:25:26,website,docs.google.com,65.0,"[""exam_review""]",synthetic,student_02
+2026-11-13 20:26:32,program,Notepad.exe,7.0,"[""exam_review""]",synthetic,student_02
+2026-11-13 20:26:39,program,Anki.exe,30.0,"[""exam_review""]",synthetic,student_02
+2026-11-13 20:27:10,program,Anki.exe,30.0,"[""exam_review"", ""language_study""]",synthetic,student_02
+2026-11-13 20:27:41,website,khanacademy.org,25.0,"[""exam_review"", ""language_study""]",synthetic,student_02
+2026-11-13 20:28:06,website,drive.google.com,59.0,"[""exam_review"", ""language_study""]",synthetic,student_02
+2026-11-13 20:29:10,website,youtube.com,16.0,"[""exam_review"", ""language_study""]",synthetic,student_02
+2026-11-14 13:15:00,website,drive.google.com,18.0,"[""language_study""]",synthetic,student_02
+2026-11-14 13:15:18,website,duolingo.com,25.0,"[""language_study""]",synthetic,student_02
+2026-11-14 13:15:43,website,youtube.com,96.0,"[""language_study""]",synthetic,student_02
+2026-11-14 13:17:23,website,youtube.com,60.0,"[""language_study""]",synthetic,student_02
+2026-11-14 13:40:23,website,youtube.com,72.0,"[""research""]",synthetic,student_02
+2026-11-14 13:41:36,website,reddit.com,62.0,"[""research""]",synthetic,student_02
+2026-11-14 13:42:39,program,Notepad.exe,30.0,"[""research""]",synthetic,student_02
+2026-11-14 13:43:09,website,notion.so,56.0,"[""research""]",synthetic,student_02
+2026-11-14 13:44:05,website,scholar.google.com,151.0,"[""research""]",synthetic,student_02
+2026-11-14 13:46:36,website,drive.google.com,31.0,"[""research""]",synthetic,student_02
+2026-11-14 13:47:17,website,drive.google.com,53.0,"[""research""]",synthetic,student_02
+2026-11-14 13:50:27,website,google.com,20.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 13:50:47,website,wikipedia.org,10.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 13:50:58,website,search.naver.com,25.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 13:51:23,website,unsplash.com,15.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 13:51:38,website,unsplash.com,33.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 14:02:11,website,google.com,38.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 14:02:49,program,chrome.exe,30.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 14:03:19,program,POWERPNT.EXE,30.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 14:03:49,program,POWERPNT.EXE,30.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 14:04:21,website,youtube.com,44.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 14:05:05,program,chrome.exe,30.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 14:05:35,website,reddit.com,86.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 14:07:01,website,github.com,127.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-14 14:09:22,website,unsplash.com,30.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-14 14:09:52,program,Photos.exe,30.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-14 14:10:22,website,drive.google.com,69.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-14 14:11:32,website,github.com,40.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-14 14:12:12,website,canva.com,86.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-14 14:13:39,website,slides.google.com,25.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-14 14:14:05,website,github.com,86.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-14 14:17:26,website,drive.google.com,17.0,"[""communication""]",synthetic,student_02
+2026-11-14 14:17:45,website,docs.google.com,62.0,"[""presentation""]",synthetic,student_02
+2026-11-14 14:18:48,website,unsplash.com,147.0,"[""presentation""]",synthetic,student_02
+2026-11-14 14:21:17,website,youtube.com,64.0,"[""presentation""]",synthetic,student_02
+2026-11-14 14:22:21,website,google.com,82.0,"[""presentation""]",synthetic,student_02
+2026-11-14 14:23:43,website,google.com,105.0,"[""presentation""]",synthetic,student_02
+2026-11-14 14:25:29,website,canva.com,22.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-14 14:25:58,program,Photos.exe,30.0,"[""presentation""]",synthetic,student_02
+2026-11-14 14:26:30,program,Photos.exe,30.0,"[""presentation""]",synthetic,student_02
+2026-11-14 14:27:00,program,Code.exe,30.0,"[""presentation""]",synthetic,student_02
+2026-11-14 14:27:32,website,drive.google.com,35.0,"[""presentation""]",synthetic,student_02
+2026-11-14 14:28:08,website,canva.com,61.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-14 14:29:10,website,canva.com,67.0,"[""design"", ""presentation""]",synthetic,student_02
+2026-11-15 14:30:00,website,google.com,34.0,"[""exam_review""]",synthetic,student_02
+2026-11-15 14:30:34,website,wikipedia.org,97.0,"[""exam_review""]",synthetic,student_02
+2026-11-15 14:32:11,website,wikipedia.org,143.0,"[""exam_review""]",synthetic,student_02
+2026-11-15 14:34:34,website,khanacademy.org,64.0,"[""exam_review""]",synthetic,student_02
+2026-11-15 14:35:38,program,chrome.exe,30.0,"[""exam_review""]",synthetic,student_02
+2026-11-15 14:37:50,website,mail.google.com,148.0,"[""communication""]",synthetic,student_02
+2026-11-15 14:40:20,website,drive.google.com,116.0,"[""communication""]",synthetic,student_02
+2026-11-15 15:03:16,website,docs.google.com,30.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-15 15:03:47,website,docs.google.com,83.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-15 15:05:10,website,mail.google.com,17.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-15 15:05:27,program,EXCEL.EXE,30.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-15 15:05:58,website,docs.google.com,152.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-15 15:09:09,program,Code.exe,30.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:09:39,program,Code.exe,30.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:10:10,website,drive.google.com,62.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:11:13,website,onedrive.live.com,21.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:11:35,website,onedrive.live.com,65.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:29:40,website,github.com,62.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:30:42,program,Code.exe,10.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:30:52,website,colab.research.google.com,30.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:31:22,website,colab.research.google.com,103.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:33:05,program,Code.exe,30.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:33:35,program,Code.exe,30.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:34:06,website,pandas.pydata.org,77.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:35:25,program,EXCEL.EXE,23.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:35:49,website,pandas.pydata.org,36.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:36:25,website,drive.google.com,49.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:37:39,website,github.com,127.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:39:47,website,pandas.pydata.org,105.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:41:33,website,search.naver.com,25.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:42:00,website,google.com,12.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:42:12,website,google.com,39.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:43:10,program,msedge.exe,30.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:43:41,website,wikipedia.org,29.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:44:36,website,google.com,39.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:45:15,website,google.com,138.0,"[""coding"", ""data_analysis""]",synthetic,student_02
+2026-11-15 15:47:33,website,colab.research.google.com,114.0,"[""data_analysis""]",synthetic,student_02
+2026-11-15 15:49:27,website,sheets.google.com,80.0,"[""data_analysis""]",synthetic,student_02
+2026-11-15 15:50:48,website,drive.google.com,86.0,"[""data_analysis""]",synthetic,student_02
+2026-11-15 15:52:14,website,drive.google.com,93.0,"[""data_analysis""]",synthetic,student_02
+2026-11-15 15:53:47,program,SumatraPDF.exe,30.0,"[""data_analysis""]",synthetic,student_02
+2026-11-15 15:54:18,program,Code.exe,27.0,"[""data_analysis""]",synthetic,student_02
+2026-11-15 15:54:46,website,colab.research.google.com,75.0,"[""data_analysis""]",synthetic,student_02
+2026-11-15 15:56:03,program,Code.exe,30.0,"[""data_analysis""]",synthetic,student_02
+2026-11-15 15:56:34,website,github.com,11.0,"[""data_analysis""]",synthetic,student_02
+2026-11-16 18:35:00,website,google.com,63.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-16 18:36:04,website,wikipedia.org,76.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-16 18:37:20,program,Obsidian.exe,30.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-16 18:38:10,website,arxiv.org,30.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-16 18:38:44,website,scholar.google.com,22.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-16 18:39:11,website,google.com,68.0,"[""research""]",synthetic,student_02
+2026-11-16 18:40:19,website,youtube.com,52.0,"[""research""]",synthetic,student_02
+2026-11-16 18:41:12,website,drive.google.com,53.0,"[""research""]",synthetic,student_02
+2026-11-16 18:42:05,program,Obsidian.exe,25.0,"[""research""]",synthetic,student_02
+2026-11-16 18:42:32,website,scholar.google.com,16.0,"[""research""]",synthetic,student_02
+2026-11-16 18:42:48,website,colab.research.google.com,7.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:42:55,website,colab.research.google.com,29.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:43:26,program,WINWORD.EXE,30.0,"[""research""]",synthetic,student_02
+2026-11-16 18:43:57,website,github.com,30.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-16 18:44:44,website,science.org,27.0,"[""research""]",synthetic,student_02
+2026-11-16 18:45:11,website,arxiv.org,117.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:47:08,program,Notepad.exe,30.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:47:38,website,scholar.google.com,25.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:48:05,website,docs.google.com,139.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:50:25,website,scholar.google.com,67.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:51:32,program,OneNote.exe,30.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:52:03,website,drive.google.com,41.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:52:44,website,drive.google.com,50.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:53:35,program,Notepad.exe,30.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:54:05,website,docs.google.com,59.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:55:04,website,docs.google.com,138.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:57:24,program,Code.exe,30.0,"[""coding"", ""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:57:54,program,Code.exe,30.0,"[""coding"", ""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:58:24,website,science.org,40.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 18:59:16,website,sheets.google.com,56.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 19:00:41,website,docs.google.com,39.0,"[""research""]",synthetic,student_02
+2026-11-16 19:01:20,website,scholar.google.com,19.0,"[""research""]",synthetic,student_02
+2026-11-16 19:01:39,program,EXCEL.EXE,30.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-16 19:02:09,website,github.com,67.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-16 19:03:18,website,science.org,62.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:04:20,website,office.com,14.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:04:35,website,docs.google.com,57.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:05:32,website,notion.so,68.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:06:40,website,arxiv.org,43.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:07:24,program,EXCEL.EXE,22.0,"[""data_analysis"", ""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:07:46,website,scholar.google.com,41.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:08:28,website,notion.so,42.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:09:10,website,notion.so,46.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:09:56,program,Obsidian.exe,30.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:10:27,website,google.com,66.0,"[""presentation"", ""research""]",synthetic,student_02
+2026-11-16 19:36:33,website,reddit.com,29.0,"[""coding""]",synthetic,student_02
+2026-11-16 19:37:04,program,Notepad.exe,6.0,"[""coding""]",synthetic,student_02
+2026-11-16 19:37:12,website,wikipedia.org,35.0,"[""coding""]",synthetic,student_02
+2026-11-16 19:38:15,website,wikipedia.org,94.0,"[""coding""]",synthetic,student_02
+2026-11-16 19:39:50,website,google.com,90.0,"[""coding""]",synthetic,student_02
+2026-11-16 19:41:21,website,google.com,33.0,"[""coding""]",synthetic,student_02
+2026-11-16 19:41:54,website,wikipedia.org,44.0,"[""coding""]",synthetic,student_02
+2026-11-16 19:42:39,website,wikipedia.org,95.0,"[""coding""]",synthetic,student_02
+2026-11-17 17:29:00,website,science.org,58.0,"[""research""]",synthetic,student_02
+2026-11-17 17:30:26,website,science.org,23.0,"[""research""]",synthetic,student_02
+2026-11-17 17:30:50,program,WINWORD.EXE,17.0,"[""research""]",synthetic,student_02
+2026-11-17 17:31:07,program,WINWORD.EXE,30.0,"[""research""]",synthetic,student_02
+2026-11-17 17:31:38,website,drive.google.com,72.0,"[""research""]",synthetic,student_02
+2026-11-17 17:32:52,website,drive.google.com,122.0,"[""research""]",synthetic,student_02
+2026-11-17 17:34:56,website,scholar.google.com,20.0,"[""research""]",synthetic,student_02
+2026-11-17 17:35:18,website,scholar.google.com,29.0,"[""research""]",synthetic,student_02
+2026-11-17 17:35:48,website,scholar.google.com,75.0,"[""research""]",synthetic,student_02
+2026-11-17 17:37:03,website,youtube.com,144.0,"[""research""]",synthetic,student_02
+2026-11-17 17:39:29,program,SumatraPDF.exe,27.0,"[""research""]",synthetic,student_02
+2026-11-17 17:39:56,website,youtube.com,54.0,"[""research""]",synthetic,student_02
+2026-11-17 17:40:51,program,Code.exe,28.0,"[""coding"", ""research""]",synthetic,student_02
+2026-11-17 17:54:19,program,Discord.exe,30.0,"[""gaming""]",synthetic,student_02
+2026-11-17 17:55:18,program,Steam.exe,30.0,"[""gaming""]",synthetic,student_02
+2026-11-17 17:55:48,website,store.steampowered.com,73.0,"[""gaming""]",synthetic,student_02
+2026-11-17 17:57:02,website,store.steampowered.com,30.0,"[""gaming""]",synthetic,student_02
+2026-11-17 17:57:34,program,Steam.exe,30.0,"[""gaming""]",synthetic,student_02
+2026-11-17 17:58:05,website,twitch.tv,30.0,"[""gaming""]",synthetic,student_02
+2026-11-17 17:58:35,website,twitch.tv,123.0,"[""gaming""]",synthetic,student_02
+2026-11-17 18:00:38,website,twitch.tv,41.0,"[""gaming""]",synthetic,student_02
+2026-11-17 18:01:19,website,drive.google.com,48.0,"[""gaming""]",synthetic,student_02
+2026-11-17 18:02:09,program,Steam.exe,30.0,"[""gaming""]",synthetic,student_02
+2026-11-17 18:02:39,program,KakaoTalk.exe,17.0,"[""gaming""]",synthetic,student_02
+2026-11-17 18:02:58,website,drive.google.com,41.0,"[""gaming""]",synthetic,student_02
+2026-11-17 18:28:39,website,docs.google.com,61.0,"[""research""]",synthetic,student_02
+2026-11-17 18:29:40,website,drive.google.com,16.0,"[""research""]",synthetic,student_02
+2026-11-17 18:29:57,website,notion.so,53.0,"[""research""]",synthetic,student_02
+2026-11-17 18:30:51,program,Obsidian.exe,30.0,"[""research""]",synthetic,student_02
+2026-11-17 18:31:23,program,Obsidian.exe,30.0,"[""research""]",synthetic,student_02
+2026-11-17 18:31:54,website,notion.so,32.0,"[""research""]",synthetic,student_02
+2026-11-17 18:32:28,program,OneNote.exe,30.0,"[""research""]",synthetic,student_02
+2026-11-17 18:32:58,website,reddit.com,23.0,"[""research""]",synthetic,student_02
+2026-11-17 18:33:22,website,search.naver.com,18.0,"[""research""]",synthetic,student_02
+2026-11-17 18:33:42,program,EXCEL.EXE,30.0,"[""data_analysis"", ""research""]",synthetic,student_02
+2026-11-17 18:34:12,website,nist.gov,78.0,"[""research""]",synthetic,student_02
+2026-11-17 18:35:31,website,scholar.google.com,33.0,"[""research""]",synthetic,student_02
+2026-11-17 18:36:04,website,arxiv.org,56.0,"[""research""]",synthetic,student_02
+2026-11-17 18:37:02,website,arxiv.org,99.0,"[""research""]",synthetic,student_02
+2026-11-17 18:38:42,website,notion.so,61.0,"[""research""]",synthetic,student_02
+2026-11-17 18:39:43,website,scholar.google.com,345.0,"[""research""]",synthetic,student_02
+2026-11-17 18:45:30,website,scholar.google.com,38.0,"[""research""]",synthetic,student_02
+2026-11-17 18:46:08,website,youtube.com,66.0,"[""research""]",synthetic,student_02
+2026-11-17 18:48:02,website,youtube.com,246.0,"[""entertainment""]",synthetic,student_02
+2026-11-11 19:30:00,website,google.com,17.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:30:19,program,Obsidian.exe,30.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:30:49,website,notion.so,40.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:31:30,website,drive.google.com,15.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:31:45,website,google.com,174.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:34:41,website,wikipedia.org,38.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:35:19,website,wikipedia.org,29.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:35:48,website,keep.google.com,120.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:37:48,website,keep.google.com,45.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:39:01,website,keep.google.com,89.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:40:31,program,Obsidian.exe,30.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:41:02,website,ebs.co.kr,25.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:41:27,program,SumatraPDF.exe,30.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:41:57,website,drive.google.com,31.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:42:28,website,docs.google.com,54.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:43:22,website,youtube.com,58.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-11 19:44:21,website,youtube.com,201.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 19:49:00,website,docs.google.com,108.0,"[""planning""]",synthetic,student_03
+2026-11-11 19:50:48,website,calendar.google.com,27.0,"[""planning""]",synthetic,student_03
+2026-11-11 19:51:16,program,SumatraPDF.exe,30.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 19:51:46,website,youtube.com,12.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 19:51:58,website,youtube.com,43.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 19:52:56,program,SumatraPDF.exe,30.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 19:53:26,website,youtube.com,38.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 19:54:05,website,youtube.com,50.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 19:54:55,website,google.com,41.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-11 19:55:48,website,google.com,63.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-11 19:57:19,website,quizlet.com,52.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-11 19:58:23,website,youtube.com,22.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-11 19:59:03,website,youtube.com,75.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-11 20:00:18,website,notion.so,164.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-11 20:03:02,website,ebs.co.kr,47.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-11 20:03:49,website,khanacademy.org,343.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:09:32,website,notion.so,65.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:10:46,website,ebs.co.kr,51.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:11:37,program,SumatraPDF.exe,30.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:12:08,website,drive.google.com,273.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:16:42,website,drive.google.com,69.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:17:52,website,drive.google.com,71.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:19:04,website,docs.google.com,24.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:19:28,website,quizlet.com,50.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:20:20,program,Photos.exe,30.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:20:52,website,youtube.com,105.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:22:37,website,drive.google.com,171.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:25:28,program,Obsidian.exe,29.0,"[""exam_review""]",synthetic,student_03
+2026-11-11 20:25:57,website,drive.google.com,136.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-11 20:28:14,website,ebs.co.kr,68.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-11 20:29:24,website,ebs.co.kr,54.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-12 19:27:00,website,drive.google.com,48.0,"[""language_study""]",synthetic,student_03
+2026-11-12 19:27:49,website,dictionary.cambridge.org,157.0,"[""language_study""]",synthetic,student_03
+2026-11-12 19:30:27,website,duolingo.com,47.0,"[""language_study""]",synthetic,student_03
+2026-11-12 19:31:14,website,wikipedia.org,22.0,"[""language_study""]",synthetic,student_03
+2026-11-12 19:31:37,website,translate.google.com,92.0,"[""language_study""]",synthetic,student_03
+2026-11-12 19:33:09,website,duolingo.com,96.0,"[""language_study""]",synthetic,student_03
+2026-11-12 19:34:46,website,duolingo.com,39.0,"[""language_study""]",synthetic,student_03
+2026-11-12 19:35:25,website,duolingo.com,153.0,"[""language_study""]",synthetic,student_03
+2026-11-12 19:37:59,program,SumatraPDF.exe,30.0,"[""language_study""]",synthetic,student_03
+2026-11-12 19:38:29,program,SumatraPDF.exe,30.0,"[""language_study""]",synthetic,student_03
+2026-11-12 19:39:01,program,Photos.exe,30.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-12 19:39:31,program,Photos.exe,30.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-12 19:40:02,website,drive.google.com,41.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-12 19:40:44,website,youtube.com,33.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-12 19:58:17,website,scholar.google.com,20.0,"[""research""]",synthetic,student_03
+2026-11-12 19:58:38,website,scholar.google.com,37.0,"[""research""]",synthetic,student_03
+2026-11-12 19:59:15,program,chrome.exe,30.0,"[""research""]",synthetic,student_03
+2026-11-12 19:59:46,website,youtube.com,74.0,"[""research""]",synthetic,student_03
+2026-11-12 20:01:02,program,Obsidian.exe,30.0,"[""research""]",synthetic,student_03
+2026-11-12 20:01:37,website,arxiv.org,305.0,"[""research""]",synthetic,student_03
+2026-11-12 20:06:43,website,google.com,28.0,"[""research""]",synthetic,student_03
+2026-11-12 20:07:12,program,Obsidian.exe,30.0,"[""research""]",synthetic,student_03
+2026-11-12 20:07:44,website,scholar.google.com,54.0,"[""research""]",synthetic,student_03
+2026-11-12 20:08:38,website,scholar.google.com,161.0,"[""research""]",synthetic,student_03
+2026-11-12 20:11:19,website,google.com,61.0,"[""research""]",synthetic,student_03
+2026-11-12 20:12:20,program,Obsidian.exe,30.0,"[""research""]",synthetic,student_03
+2026-11-12 20:12:51,website,google.com,241.0,"[""research""]",synthetic,student_03
+2026-11-12 20:16:52,website,wikipedia.org,70.0,"[""research""]",synthetic,student_03
+2026-11-12 20:18:03,website,drive.google.com,75.0,"[""research""]",synthetic,student_03
+2026-11-12 20:19:19,website,nist.gov,142.0,"[""research""]",synthetic,student_03
+2026-11-12 20:21:41,website,nist.gov,24.0,"[""research""]",synthetic,student_03
+2026-11-12 20:25:58,program,chrome.exe,30.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-12 20:26:29,website,google.com,20.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-12 20:26:49,website,ebs.co.kr,30.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-12 20:27:19,website,ebs.co.kr,46.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-12 20:28:05,website,ebs.co.kr,21.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-12 20:28:26,website,drive.google.com,61.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-12 20:43:27,program,Code.exe,28.0,"[""data_analysis""]",synthetic,student_03
+2026-11-12 20:43:57,program,Code.exe,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-12 20:44:27,program,Code.exe,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-12 20:44:57,program,Code.exe,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-13 17:30:00,website,docs.google.com,345.0,"[""data_analysis""]",synthetic,student_03
+2026-11-13 17:35:45,website,sheets.google.com,80.0,"[""data_analysis""]",synthetic,student_03
+2026-11-13 17:53:05,program,Obsidian.exe,16.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-13 17:53:21,website,drive.google.com,16.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-13 17:53:38,website,arxiv.org,14.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-13 17:53:52,website,drive.google.com,81.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-13 17:55:14,website,docs.google.com,27.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 17:55:42,website,docs.google.com,57.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 17:56:39,website,docs.google.com,13.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 17:56:54,website,docs.google.com,17.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 17:57:12,website,drive.google.com,20.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 17:57:32,website,docs.google.com,76.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 17:58:50,website,docs.google.com,36.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 17:59:26,website,nist.gov,25.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 18:00:04,website,google.com,57.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 18:01:02,website,search.naver.com,29.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 18:01:31,website,reddit.com,31.0,"[""reading"", ""research""]",synthetic,student_03
+2026-11-13 18:04:59,website,docs.google.com,27.0,"[""planning""]",synthetic,student_03
+2026-11-13 18:05:27,website,mail.google.com,55.0,"[""planning""]",synthetic,student_03
+2026-11-13 18:06:22,website,mail.google.com,66.0,"[""planning""]",synthetic,student_03
+2026-11-13 18:07:28,website,calendar.google.com,54.0,"[""planning""]",synthetic,student_03
+2026-11-13 18:26:22,website,drive.google.com,29.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:26:51,program,Obsidian.exe,14.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:27:07,program,Obsidian.exe,30.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:27:39,program,WINWORD.EXE,30.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:28:31,program,WINWORD.EXE,30.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:29:01,website,notion.so,74.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:30:16,website,notion.so,28.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:30:45,website,drive.google.com,57.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:31:43,program,Obsidian.exe,13.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:31:56,website,docs.google.com,32.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:32:28,website,docs.google.com,62.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:33:32,website,office.com,85.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:34:58,website,office.com,25.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:35:24,website,docs.google.com,28.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:35:54,website,docs.google.com,334.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:41:29,website,google.com,52.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:42:35,website,youtube.com,22.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:42:59,website,google.com,52.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:43:51,website,dictionary.cambridge.org,41.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:44:32,website,grammarly.com,41.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:45:14,website,grammarly.com,130.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:47:24,website,drive.google.com,43.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:48:07,program,WINWORD.EXE,19.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:48:28,website,docs.google.com,106.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:50:16,website,docs.google.com,57.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:51:13,website,dictionary.cambridge.org,33.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:51:46,program,WINWORD.EXE,30.0,"[""writing""]",synthetic,student_03
+2026-11-13 18:52:17,website,grammarly.com,124.0,"[""writing""]",synthetic,student_03
+2026-11-14 13:06:00,website,science.org,137.0,"[""research""]",synthetic,student_03
+2026-11-14 13:08:18,website,drive.google.com,141.0,"[""research""]",synthetic,student_03
+2026-11-14 13:11:04,website,docs.google.com,40.0,"[""research""]",synthetic,student_03
+2026-11-14 13:12:11,website,docs.google.com,34.0,"[""research""]",synthetic,student_03
+2026-11-14 13:12:46,program,Code.exe,30.0,"[""coding"", ""research""]",synthetic,student_03
+2026-11-14 13:13:16,website,arxiv.org,53.0,"[""research""]",synthetic,student_03
+2026-11-14 13:14:09,website,arxiv.org,77.0,"[""research""]",synthetic,student_03
+2026-11-14 13:15:34,program,EXCEL.EXE,19.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-14 13:15:54,program,Notepad.exe,30.0,"[""research""]",synthetic,student_03
+2026-11-14 13:16:24,website,notion.so,80.0,"[""research""]",synthetic,student_03
+2026-11-14 13:17:46,website,notion.so,32.0,"[""research""]",synthetic,student_03
+2026-11-14 13:18:18,website,notion.so,58.0,"[""research""]",synthetic,student_03
+2026-11-14 13:19:17,website,notion.so,18.0,"[""research""]",synthetic,student_03
+2026-11-14 13:19:35,program,WindowsTerminal.exe,30.0,"[""coding"", ""research""]",synthetic,student_03
+2026-11-14 13:20:05,website,github.com,44.0,"[""coding"", ""research""]",synthetic,student_03
+2026-11-14 13:20:51,website,github.com,92.0,"[""coding"", ""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:22:28,program,Code.exe,22.0,"[""coding"", ""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:22:52,program,Code.exe,30.0,"[""coding"", ""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:23:22,website,docs.google.com,64.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:24:28,website,arxiv.org,50.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:25:18,program,WINWORD.EXE,30.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:25:50,website,notion.so,62.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:26:52,website,notion.so,22.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:27:15,website,science.org,109.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:29:04,website,science.org,44.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:29:48,website,science.org,87.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-14 13:31:57,website,mail.google.com,22.0,"[""communication""]",synthetic,student_03
+2026-11-14 13:32:20,website,youtube.com,42.0,"[""research""]",synthetic,student_03
+2026-11-14 13:33:03,website,youtube.com,27.0,"[""research""]",synthetic,student_03
+2026-11-14 13:33:30,website,drive.google.com,28.0,"[""research""]",synthetic,student_03
+2026-11-14 13:33:59,website,notion.so,31.0,"[""research""]",synthetic,student_03
+2026-11-14 13:34:32,website,nist.gov,38.0,"[""research""]",synthetic,student_03
+2026-11-14 13:35:10,program,OneNote.exe,30.0,"[""research""]",synthetic,student_03
+2026-11-14 13:49:40,website,google.com,154.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 13:52:15,website,drive.google.com,160.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 13:54:55,website,youtube.com,58.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 13:55:53,website,youtube.com,25.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 13:56:19,website,youtube.com,36.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 13:56:55,website,khanacademy.org,111.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 13:58:46,website,khanacademy.org,74.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 14:00:02,website,khanacademy.org,49.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 14:00:53,program,Notepad.exe,30.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 14:01:51,program,Notepad.exe,18.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 14:02:09,program,Notepad.exe,30.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-14 14:05:02,website,google.com,83.0,"[""coding""]",synthetic,student_03
+2026-11-14 14:28:25,website,search.naver.com,10.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-14 14:28:36,website,search.naver.com,52.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-14 14:29:28,website,scholar.google.com,16.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-14 14:29:44,website,youtube.com,60.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-14 14:30:46,website,youtube.com,88.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-14 14:32:14,program,EXCEL.EXE,30.0,"[""data_analysis"", ""research""]",synthetic,student_03
+2026-11-14 14:32:45,website,youtube.com,98.0,"[""research""]",synthetic,student_03
+2026-11-14 14:34:23,website,youtube.com,171.0,"[""research""]",synthetic,student_03
+2026-11-15 15:14:00,website,reddit.com,58.0,"[""gaming""]",synthetic,student_03
+2026-11-15 15:14:58,website,youtube.com,82.0,"[""gaming""]",synthetic,student_03
+2026-11-15 15:16:21,program,vlc.exe,22.0,"[""gaming""]",synthetic,student_03
+2026-11-15 15:16:44,program,chrome.exe,28.0,"[""gaming""]",synthetic,student_03
+2026-11-15 15:17:13,website,youtube.com,144.0,"[""gaming""]",synthetic,student_03
+2026-11-15 15:19:38,program,Discord.exe,30.0,"[""gaming""]",synthetic,student_03
+2026-11-15 15:36:08,website,quizlet.com,123.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:38:11,website,quizlet.com,41.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:38:53,website,youtube.com,39.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:39:33,website,wikipedia.org,66.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:40:40,website,youtube.com,69.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:41:51,website,drive.google.com,58.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:42:51,website,quizlet.com,51.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:43:42,website,drive.google.com,134.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:45:56,website,wikipedia.org,211.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:49:28,website,wikipedia.org,205.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:53:10,website,google.com,71.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:54:22,website,google.com,165.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:57:07,website,drive.google.com,30.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:57:37,website,drive.google.com,104.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 15:59:23,website,drive.google.com,61.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:00:24,website,quizlet.com,16.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:00:40,website,drive.google.com,51.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:01:31,program,Obsidian.exe,29.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:02:02,program,Obsidian.exe,30.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:02:32,website,khanacademy.org,34.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:03:07,website,khanacademy.org,49.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:04:24,website,classroom.google.com,57.0,"[""communication""]",synthetic,student_03
+2026-11-15 16:05:21,program,KakaoTalk.exe,30.0,"[""communication""]",synthetic,student_03
+2026-11-15 16:05:51,website,drive.google.com,37.0,"[""communication""]",synthetic,student_03
+2026-11-15 16:06:29,website,mail.google.com,156.0,"[""communication""]",synthetic,student_03
+2026-11-15 16:09:05,website,notion.so,14.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:09:41,website,notion.so,61.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:10:42,website,notion.so,69.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:11:52,website,ebs.co.kr,20.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:12:12,website,youtube.com,216.0,"[""exam_review"", ""language_study""]",synthetic,student_03
+2026-11-15 16:28:48,website,google.com,34.0,"[""entertainment""]",synthetic,student_03
+2026-11-15 16:29:22,website,google.com,36.0,"[""entertainment""]",synthetic,student_03
+2026-11-15 16:30:02,program,chrome.exe,30.0,"[""entertainment""]",synthetic,student_03
+2026-11-15 16:30:34,website,google.com,54.0,"[""entertainment""]",synthetic,student_03
+2026-11-15 16:31:28,website,twitch.tv,152.0,"[""entertainment""]",synthetic,student_03
+2026-11-16 17:12:00,program,POWERPNT.EXE,30.0,"[""design"", ""presentation""]",synthetic,student_03
+2026-11-16 17:12:31,website,slides.google.com,40.0,"[""design"", ""presentation""]",synthetic,student_03
+2026-11-16 17:13:34,program,WINWORD.EXE,30.0,"[""design"", ""presentation""]",synthetic,student_03
+2026-11-16 17:14:06,website,canva.com,27.0,"[""design"", ""presentation""]",synthetic,student_03
+2026-11-16 17:14:33,website,notion.so,15.0,"[""design"", ""presentation""]",synthetic,student_03
+2026-11-16 17:14:49,program,Discord.exe,30.0,"[""design"", ""presentation""]",synthetic,student_03
+2026-11-16 17:15:20,website,drive.google.com,9.0,"[""design"", ""presentation""]",synthetic,student_03
+2026-11-16 17:15:30,website,drive.google.com,14.0,"[""presentation""]",synthetic,student_03
+2026-11-16 17:15:44,program,KakaoTalk.exe,30.0,"[""presentation""]",synthetic,student_03
+2026-11-16 17:16:14,program,Discord.exe,30.0,"[""presentation""]",synthetic,student_03
+2026-11-16 17:16:45,website,canva.com,16.0,"[""design"", ""presentation""]",synthetic,student_03
+2026-11-16 17:17:03,website,mail.google.com,22.0,"[""presentation""]",synthetic,student_03
+2026-11-16 17:17:25,website,notion.so,38.0,"[""presentation""]",synthetic,student_03
+2026-11-16 17:18:03,website,reddit.com,12.0,"[""presentation""]",synthetic,student_03
+2026-11-16 17:18:16,website,reddit.com,16.0,"[""presentation""]",synthetic,student_03
+2026-11-16 17:30:32,website,keep.google.com,27.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-16 17:31:07,website,science.org,59.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-16 17:32:07,website,notion.so,59.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-16 17:33:06,website,notion.so,40.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-16 17:33:46,program,Obsidian.exe,30.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-16 17:34:16,website,google.com,20.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-16 17:34:36,program,Obsidian.exe,30.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-16 17:35:08,website,wikipedia.org,64.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-16 17:36:13,website,wikipedia.org,64.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-16 17:37:18,program,Obsidian.exe,30.0,"[""presentation"", ""research""]",synthetic,student_03
+2026-11-16 17:37:50,website,drive.google.com,74.0,"[""research""]",synthetic,student_03
+2026-11-16 17:39:04,website,notion.so,81.0,"[""research""]",synthetic,student_03
+2026-11-16 17:54:25,program,EXCEL.EXE,23.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 17:55:04,program,EXCEL.EXE,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 17:55:35,program,EXCEL.EXE,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 17:56:07,website,notion.so,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 17:56:38,website,notion.so,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 17:57:09,website,notion.so,54.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 17:58:04,website,onedrive.live.com,74.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 17:59:19,program,EXCEL.EXE,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 17:59:49,program,WindowsTerminal.exe,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 18:00:20,program,WindowsTerminal.exe,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 18:00:50,program,EXCEL.EXE,30.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 18:01:20,website,github.com,45.0,"[""data_analysis""]",synthetic,student_03
+2026-11-16 18:03:54,website,search.naver.com,60.0,"[""entertainment""]",synthetic,student_03
+2026-11-16 18:04:54,website,google.com,39.0,"[""entertainment""]",synthetic,student_03
+2026-11-16 18:05:34,website,youtube.com,15.0,"[""entertainment""]",synthetic,student_03
+2026-11-16 18:05:49,website,youtube.com,31.0,"[""entertainment""]",synthetic,student_03
+2026-11-16 18:06:20,website,youtube.com,32.0,"[""entertainment""]",synthetic,student_03
+2026-11-16 18:06:52,website,youtube.com,27.0,"[""entertainment""]",synthetic,student_03
+2026-11-16 18:07:19,website,sheets.google.com,85.0,"[""coding"", ""data_analysis""]",synthetic,student_03
+2026-11-16 18:08:46,website,sheets.google.com,152.0,"[""coding"", ""data_analysis""]",synthetic,student_03
+2026-11-16 18:11:18,website,colab.research.google.com,40.0,"[""coding"", ""data_analysis""]",synthetic,student_03
+2026-11-17 18:08:00,website,duolingo.com,55.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:08:57,website,duolingo.com,40.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:09:38,website,drive.google.com,61.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:10:40,website,youtube.com,169.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:13:52,website,youtube.com,87.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:15:19,website,wikipedia.org,23.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:15:42,website,youtube.com,95.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:17:18,website,youtube.com,212.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:21:37,website,news.google.com,50.0,"[""news_reading""]",synthetic,student_03
+2026-11-17 18:22:28,website,duolingo.com,55.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:23:25,program,Anki.exe,17.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:23:42,website,dictionary.cambridge.org,54.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:24:36,website,docs.google.com,53.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:25:30,website,translate.google.com,60.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:27:00,website,translate.google.com,51.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:27:51,website,dictionary.cambridge.org,147.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:30:20,website,dictionary.cambridge.org,47.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:31:07,website,youtube.com,115.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:33:02,website,twitch.tv,118.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:35:00,website,reddit.com,145.0,"[""language_study""]",synthetic,student_03
+2026-11-17 18:37:26,website,google.com,96.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-17 18:39:03,website,dictionary.cambridge.org,64.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-17 18:40:35,website,youtube.com,71.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-17 18:41:46,website,youtube.com,61.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-17 18:43:07,website,twitch.tv,53.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-17 18:44:02,website,twitch.tv,40.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-17 18:44:43,website,twitch.tv,95.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-17 18:46:19,website,twitch.tv,59.0,"[""language_study"", ""reading""]",synthetic,student_03
+2026-11-17 18:58:18,program,SumatraPDF.exe,30.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-17 18:58:49,website,classroom.google.com,101.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-17 19:00:31,website,youtube.com,117.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-17 19:02:28,website,ebs.co.kr,71.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-17 19:03:40,website,ebs.co.kr,15.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-17 19:03:55,website,classroom.google.com,173.0,"[""homework"", ""reading""]",synthetic,student_03
+2026-11-17 19:06:48,website,wikipedia.org,84.0,"[""homework""]",synthetic,student_03
+2026-11-17 19:08:13,website,drive.google.com,345.0,"[""homework""]",synthetic,student_03
+2026-11-17 19:17:55,website,youtube.com,73.0,"[""coding""]",synthetic,student_03
+2026-11-17 19:19:17,website,search.naver.com,18.0,"[""coding""]",synthetic,student_03
+2026-11-17 19:19:35,website,reddit.com,21.0,"[""coding""]",synthetic,student_03
+2026-11-17 19:19:56,website,reddit.com,38.0,"[""coding""]",synthetic,student_03
+2026-11-17 19:20:34,website,stackoverflow.com,24.0,"[""coding""]",synthetic,student_03
+2026-11-17 19:20:58,website,stackoverflow.com,36.0,"[""coding""]",synthetic,student_03
+2026-11-17 19:21:34,website,google.com,161.0,"[""coding""]",synthetic,student_03
+2026-11-17 19:24:17,website,docs.python.org,128.0,"[""coding""]",synthetic,student_03
+2026-11-17 19:26:26,program,SumatraPDF.exe,30.0,"[""coding""]",synthetic,student_03
+2026-11-17 19:30:35,website,ebs.co.kr,41.0,"[""exam_review"", ""reading""]",synthetic,student_03
+2026-11-17 19:52:16,website,docs.google.com,44.0,"[""writing""]",synthetic,student_03
+2026-11-17 19:53:00,website,keep.google.com,118.0,"[""writing""]",synthetic,student_03
+2026-11-17 19:55:00,website,notion.so,32.0,"[""writing""]",synthetic,student_03
+2026-11-17 19:55:32,program,WINWORD.EXE,25.0,"[""writing""]",synthetic,student_03
+2026-11-17 19:55:57,program,WINWORD.EXE,30.0,"[""writing""]",synthetic,student_03
+2026-11-17 19:56:28,website,grammarly.com,43.0,"[""writing""]",synthetic,student_03
+2026-11-17 19:57:12,program,Obsidian.exe,28.0,"[""writing""]",synthetic,student_03

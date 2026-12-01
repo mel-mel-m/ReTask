@@ -1,0 +1,12 @@
+{
+  "participant_id": "25039",
+  "start": "2026-11-29 08:13:00",
+  "end": "2026-11-29 13:10:00",
+  "data_origin": "collected",
+  "basis": "User-reported past activity: studying, recreation and ReTask work. Detailed app switches, times and labels were filled in using the observed duration distribution; not measured by the collector at that time.",
+  "rows": 5122,
+  "foreground_events": 3872,
+  "median_seconds": 0.578,
+  "max_seconds": 59.316,
+  "browser": "whale.exe"
+}
